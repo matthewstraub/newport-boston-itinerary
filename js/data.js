@@ -9,7 +9,7 @@
  *       place:   { id, name, cat, town, lat, lng, label?, addr?, desc?, note?, tip?,
  *                  links?: { web?, webLabel?, tickets?, ticketsLabel?, wiki?, wikiLabel? },
  *                  nights?, alt?, q?, by? }
- *       leg:     { leg: "car" | "train" | "plane", text, via?: [[lat, lng, "label"], ...] }
+ *       leg:     { leg: "car" | "train" | "bus" | "boat" | "plane", text, via?: [[lat, lng, "label"], ...] }
  *       heading: { heading: "Sub-heading text" }
  *   tips:       [{ title, text, link?: { label, href }, links?: [{ label, href }], signs?, more? }]
  */
