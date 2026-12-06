@@ -4,13 +4,21 @@ Our May 2026 trip itinerary from Newport, Rhode Island to Boston, Massachusetts 
 
 **Live site:** <https://matthewstraub.github.io/newport-boston-itinerary/>
 
-## Local preview
+## Editing
+
+All the content lives in [`js/data.js`](js/data.js): days, places, notes and tips. Each place needs `name`, `cat` (category), `town`, `lat` and `lng`; everything else is optional. The comment at the top of the file lists every field.
+
+## Previewing locally
 
 ```bash
-python3 -m http.server 8765 --bind 127.0.0.1
+python3 -m http.server 8767 --bind 127.0.0.1
 ```
 
-Then open <http://127.0.0.1:8765/>.
+Then open <http://127.0.0.1:8767/>.
+
+## Publishing
+
+The site is served by GitHub Pages from the root of the `main` branch. Push to `main` and Pages redeploys within a minute or two.
 
 ## Re-rendering the share card
 
@@ -19,3 +27,9 @@ Then open <http://127.0.0.1:8765/>.
   --hide-scrollbars --no-first-run --user-data-dir="$(mktemp -d)" --window-size=1200,630 \
   --virtual-time-budget=8000 --screenshot="$PWD/og-image.png" "file://$PWD/tools/og-card.html"
 ```
+
+## Credits
+
+- Map: [MapLibre GL JS](https://maplibre.org) with the free [OpenFreeMap](https://openfreemap.org) "Liberty" style (colors nudged toward Apple Maps in `js/app.js`), © [OpenMapTiles](https://www.openmaptiles.org/), data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors
+- Icons: [Lucide](https://lucide.dev) (ISC license)
+- Fonts: [Fraunces](https://fonts.google.com/specimen/Fraunces) and [Inter](https://fonts.google.com/specimen/Inter)

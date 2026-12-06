@@ -47,10 +47,10 @@ window.TRIP = {
           name: "Residence Inn Newport Middletown",
           cat: "stay",
           town: "Middletown, RI",
-          lat: 41.5256,
-          lng: -71.2923,
+          lat: 41.514376,
+          lng: -71.298833,
           nights: 2,
-          addr: "325 West Main Road, Middletown, RI 02842",
+          addr: "325 West Main Road",
           desc: "Extended-stay suite hotel just north of downtown Newport with in-room kitchens, complimentary breakfast, and free on-site parking.",
           tip: "Staying in Middletown saves on downtown hotel rates and parking, and it is about a ten-minute drive to Thames Street and the mansions.",
           links: {
@@ -66,7 +66,7 @@ window.TRIP = {
           lng: -71.29861,
           label: "Mansion",
           by: "car",
-          addr: "44 Ochre Point Ave, Newport, RI 02840",
+          addr: "44 Ochre Point Ave",
           desc: "The 70-room Italian Renaissance-style summer estate built in 1895 for Cornelius Vanderbilt II, overlooking the Atlantic cliffs.",
           tip: "Tickets are timed-entry and best booked in advance. Bring your own headphones or earbuds for the downloadable self-guided audio tour.",
           links: {
@@ -80,13 +80,13 @@ window.TRIP = {
           name: "Mother Pizzeria",
           cat: "food",
           town: "Newport, RI",
-          lat: 41.4902,
-          lng: -71.3177,
+          lat: 41.490004,
+          lng: -71.316763,
           label: "Dinner",
           by: "car",
-          addr: "49 Long Wharf Mall, Newport, RI 02840",
+          addr: "49 Long Wharf Mall",
           desc: "Neighborhood pizzeria in Long Wharf Mall serving naturally fermented sourdough pizzas, salads, and cocktails.",
-          tip: "Reserve ahead on Resy, though they hold bar seats and a section of tables for walk-ins. First-hour parking is validated at Long Wharf Mall.",
+          tip: "Reserve ahead on Resy, though they hold the bar and a section of tables for walk-ins. Parking at Long Wharf Mall is free for the first hour.",
           links: {
             web: "https://www.motherpizzeria.com/location/mother-pizzeria-newport/"
           }
@@ -98,18 +98,18 @@ window.TRIP = {
       where: "Newport",
       title: "Harbor cruise, Ocean Drive, and Cliff Walk",
       intro: "A full coastal day in Newport: morning coffee, browsing the harborfront, getting out on Narragansett Bay, driving the peninsula, walking the cliffs, and seafood on the water.",
-      from: [41.5256, -71.2923],
+      from: [41.514376, -71.298833],
       items: [
         {
           id: "n-nitro",
           name: "The Nitro Bar",
           cat: "food",
           town: "Newport, RI",
-          lat: 41.4832,
-          lng: -71.3137,
+          lat: 41.482436,
+          lng: -71.314415,
           label: "Coffee",
           by: "car",
-          addr: "404 Thames St, Newport, RI 02840",
+          addr: "404 Thames St",
           desc: "Rhode Island coffee shop known for nitro cold brew on tap, creative seasonal lattes, and breakfast bites.",
           tip: "They have two Newport shops (Thames Street and 2 Pond Ave). Lines build up mid-morning, so ordering ahead online saves time.",
           links: {
@@ -124,7 +124,7 @@ window.TRIP = {
           lat: 41.4867,
           lng: -71.3164,
           label: "Waterfront",
-          addr: "13 Bowen's Wharf, Newport, RI 02840",
+          addr: "13 Bowen's Wharf",
           desc: "Historic 18th-century brick-and-granite commercial wharf lined with harborfront shops, galleries, restaurants, and boat departures.",
           tip: "A good place to park once and explore the downtown waterfront on foot before your harbor cruise.",
           links: {
@@ -136,12 +136,12 @@ window.TRIP = {
           name: "Coastal Queen Cruises",
           cat: "sight",
           town: "Newport, RI",
-          lat: 41.4865,
-          lng: -71.3172,
+          lat: 41.486940,
+          lng: -71.316643,
           label: "Boat cruise",
-          addr: "5 Bowen's Landing, Bowen's Wharf, Newport, RI 02840",
+          addr: "5 Bowen's Landing, Bowen's Wharf",
           desc: "Narrated sightseeing cruises through Newport Harbor and Narragansett Bay past lighthouses, historic forts, and waterfront estates.",
-          tip: "Advance reservations are required, and regular scenic bay cruises run seasonally through October. Bring a light layer for the open-air upper deck.",
+          tip: "Book ahead online. The Scenic Bay Cruise runs from April to November, and the upper deck has a roof and clear roll-down curtains, but bring a light layer for the breeze on the water.",
           links: {
             web: "https://cruiseri.com/cruises-tours/"
           }
@@ -155,7 +155,7 @@ window.TRIP = {
           lng: -71.3536,
           label: "Scenic drive",
           by: "car",
-          addr: "Ocean Ave, Newport, RI 02840",
+          addr: "Ocean Ave",
           q: "Ocean Drive Brenton Point State Park Newport RI",
           desc: "Ten-mile coastal loop around the southern tip of Aquidneck Island passing Fort Adams, Brenton Point State Park, rocky coves, and oceanfront estates.",
           tip: "Pull off at Brenton Point State Park for wide Atlantic views and free parking.",
@@ -173,10 +173,10 @@ window.TRIP = {
           lng: -71.3021,
           label: "Coastal walk",
           by: "car",
-          addr: "119 Memorial Blvd to Bellevue Ave, Newport, RI 02840",
+          addr: "119 Memorial Blvd to Bellevue Ave",
           q: "Newport Cliff Walk Forty Steps Newport RI",
           desc: "A 3.5-mile public coastal trail pairing dramatic Atlantic shoreline views on one side with the back lawns of Gilded Age mansions on the other.",
-          tip: "Free and open sunrise to sunset. Metered parking is available at the end of Narragansett Avenue (Forty Steps) and at Easton's Beach; a short damaged section has a signed street detour while repairs continue.",
+          tip: "Free and open sunrise to sunset. Metered parking is available at the end of Narragansett Avenue (Forty Steps) and at Easton's Beach. A damaged section between Narragansett Avenue and Webster Street is closed for the foreseeable future, with a signed street detour.",
           links: {
             web: "https://cliffwalk.com/",
             wiki: "https://en.wikipedia.org/wiki/Newport_Cliff_Walk"
@@ -187,11 +187,11 @@ window.TRIP = {
           name: "The Mooring Seafood Kitchen & Bar",
           cat: "food",
           town: "Newport, RI",
-          lat: 41.4856,
-          lng: -71.3167,
+          lat: 41.485614,
+          lng: -71.316148,
           label: "Dinner",
           by: "car",
-          addr: "1 Sayers Wharf, Newport, RI 02840",
+          addr: "1 Sayers Wharf",
           desc: "Classic waterfront New England seafood restaurant sitting right on Newport Harbor with an outdoor mahogany deck and raw bar.",
           tip: "Book a dinner table ahead, especially if you want a waterfront seat around sunset.",
           links: {
@@ -205,18 +205,18 @@ window.TRIP = {
       where: "Newport · Boston",
       title: "Castle Hill, then north to Boston",
       intro: "One last Newport morning with coffee and bay views from the Adirondack chairs at Castle Hill, then the drive north to Boston for dinner and vinyl-spun cocktails.",
-      from: [41.5256, -71.2923],
+      from: [41.514376, -71.298833],
       items: [
         {
           id: "n-nitro-2",
           name: "The Nitro Bar (Pond Ave)",
           cat: "food",
           town: "Newport, RI",
-          lat: 41.4932,
-          lng: -71.3138,
+          lat: 41.494594,
+          lng: -71.309923,
           label: "Coffee",
           by: "car",
-          addr: "2 Pond Ave, Newport, RI 02840",
+          addr: "2 Pond Ave",
           desc: "The Pond Avenue cafe location of The Nitro Bar, convenient on the way out toward Ocean Drive or the bridge.",
           links: {
             web: "https://thenitrocart.com/pages/contact"
@@ -231,9 +231,9 @@ window.TRIP = {
           lng: -71.3610,
           label: "Waterfront",
           by: "car",
-          addr: "590 Ocean Drive, Newport, RI 02840",
+          addr: "590 Ocean Drive",
           desc: "Sloping seaside lawn and terrace at Castle Hill Inn, dotted with white Adirondack chairs overlooking the entrance to Narragansett Bay.",
-          tip: "Dining reservations open up to 30 days ahead. The outdoor lawn is seasonal and weather-dependent.",
+          tip: "The Adirondack chairs on the lawn are seasonal and first come, first served, for drinks only. For a meal, book an outdoor table at the Lawn Terrace restaurant; those bookings are cancelled in bad weather.",
           links: {
             web: "https://www.castlehillinn.com/dine/restaurants/the-lawn-terrace"
           }
@@ -247,10 +247,10 @@ window.TRIP = {
           name: "Moxy Boston Downtown",
           cat: "stay",
           town: "Boston, MA",
-          lat: 42.3502,
-          lng: -71.0649,
+          lat: 42.350885,
+          lng: -71.064593,
           nights: 3,
-          addr: "240 Tremont St, Boston, MA 02116",
+          addr: "240 Tremont St",
           desc: "Compact, modern boutique hotel in Boston's Theater District, a short walk from Boston Common, Downtown Crossing, and T stations.",
           tip: "There is no on-site parking at the hotel, so plan on using a nearby downtown garage if you bring a car.",
           links: {
@@ -266,7 +266,7 @@ window.TRIP = {
           lat: 42.3554,
           lng: -71.0616,
           label: "Dinner",
-          addr: "2 Winter Pl, Boston, MA 02108",
+          addr: "2 Winter Pl",
           desc: "Low-lit modern supper club tucked into the historic former Locke-Ober space, serving shareable plates and craft cocktails.",
           tip: "Reservations are for supper only (not cocktails alone) and carry a per-person fee for late cancellations within 12 hours.",
           links: {
@@ -281,7 +281,7 @@ window.TRIP = {
           lat: 42.3552,
           lng: -71.0619,
           label: "Listening bar",
-          addr: "17 Temple Pl, Boston, MA 02111",
+          addr: "17 Temple Pl",
           desc: "Intimate vinyl listening lounge and cocktail bar right around the corner from Yvonne's, pairing Japanese-inspired drinks with records spun behind the bar.",
           tip: "Closed Sundays. Walk-ins are welcome, or reserve on Resy (note the 24-hour cancellation policy).",
           links: {
@@ -295,7 +295,7 @@ window.TRIP = {
       where: "Boston",
       title: "The Gardner Museum, parks, and the North End",
       intro: "A classic Boston walking day: starting in the Fenway at the Gardner Museum's Venetian courtyard, strolling across the Common and Public Garden, grabbing warm cider donuts, and ending in the North End.",
-      from: [42.3502, -71.0649],
+      from: [42.350885, -71.064593],
       items: [
         {
           id: "b-gardner",
@@ -305,7 +305,7 @@ window.TRIP = {
           lat: 42.33861,
           lng: -71.09889,
           label: "Museum",
-          addr: "25 Evans Way, Boston, MA 02115",
+          addr: "25 Evans Way",
           desc: "Venetian-style palazzo built around a lush, skylit courtyard garden housing Isabella Stewart Gardner's art collection—arranged permanently as she left it.",
           tip: "Closed Tuesdays. Timed-entry tickets sell out fast on weekends, so book online ahead of time. Easy ride on the Green Line E branch.",
           links: {
@@ -322,7 +322,7 @@ window.TRIP = {
           lat: 42.3546,
           lng: -71.0678,
           label: "Parks",
-          addr: "Tremont St & Charles St, Boston, MA 02116",
+          addr: "Tremont St & Charles St",
           desc: "Side-by-side downtown landmarks: Boston Common (America's oldest public park, founded in 1634) and the flowery Public Garden (America's first public botanical garden, established in 1837).",
           links: {
             web: "https://www.boston.gov/parks/public-garden",
@@ -337,7 +337,7 @@ window.TRIP = {
           lat: 42.36204,
           lng: -71.05690,
           label: "Market & donuts",
-          addr: "100 Hanover St, Boston, MA 02108",
+          addr: "100 Hanover St",
           desc: "Year-round indoor market showcasing New England food producers—head to the Red Apple Farm stall inside for warm apple cider donuts and cider.",
           tip: "Open daily right next to Haymarket T station and a quick walk into the North End.",
           links: {
@@ -355,7 +355,7 @@ window.TRIP = {
           lat: 42.3632,
           lng: -71.0547,
           label: "Bakery",
-          addr: "257 Hanover St, Boston, MA 02113",
+          addr: "257 Hanover St",
           desc: "Long-running family-owned Italian bakery on Hanover Street famous for cannoli filled to order, cookies, and cakes.",
           tip: "Bring cash just in case—Modern Pastry has a longstanding cash-only reputation at the counter, and lines move quickly even when they stretch onto the sidewalk.",
           links: {
@@ -370,7 +370,7 @@ window.TRIP = {
           lat: 42.3647,
           lng: -71.0542,
           label: "Neighborhood",
-          addr: "Hanover St & Salem St, Boston, MA 02113",
+          addr: "Hanover St & Salem St",
           desc: "Boston's oldest residential neighborhood and Little Italy, packed with narrow brick streets, Italian restaurants, espresso bars, and Freedom Trail stops like the Old North Church.",
           links: {
             wiki: "https://en.wikipedia.org/wiki/North_End,_Boston"
@@ -383,7 +383,7 @@ window.TRIP = {
       where: "Boston · Salem",
       title: "Museum of Fine Arts and a trip to Salem",
       intro: "A morning at one of the largest art museums in the country, followed by an afternoon trip up the North Shore to Salem.",
-      from: [42.3502, -71.0649],
+      from: [42.350885, -71.064593],
       items: [
         {
           id: "b-mfa",
@@ -393,8 +393,8 @@ window.TRIP = {
           lat: 42.3394,
           lng: -71.0942,
           label: "Museum",
-          addr: "465 Huntington Ave, Boston, MA 02115",
-          desc: "Encyclopedic art museum housing more than 450,000 works spanning ancient Egypt, Asia, European Impressionism, and the Art of the Americas.",
+          addr: "465 Huntington Ave",
+          desc: "Encyclopedic art museum housing more than 500,000 works spanning ancient Egypt, Asia, European Impressionism, and the Art of the Americas.",
           tip: "Closed Tuesdays; open late on Thursdays and Fridays. General admission covers the main collection, while some special exhibitions require a timed ticket.",
           links: {
             web: "https://www.mfa.org/visit",
@@ -413,7 +413,7 @@ window.TRIP = {
           lat: 42.5194,
           lng: -70.8972,
           label: "Day trip",
-          addr: "Downtown Salem, MA 01970",
+          addr: "Downtown Salem",
           q: "Downtown Salem Essex Street Pedestrian Mall MA",
           desc: "Walkable coastal city north of Boston known for its 17th-century colonial history, maritime waterfront, Peabody Essex Museum, and independent shops.",
           tip: "Taking the Newburyport/Rockport Commuter Rail from Boston's North Station drops you a short walk from downtown and skips parking; weekend Commuter Rail passes are a bargain.",
@@ -430,7 +430,7 @@ window.TRIP = {
       where: "Boston",
       title: "Check out and head home",
       intro: "An unscheduled final morning in Boston before checking out and heading home.",
-      from: [42.3502, -71.0649],
+      from: [42.350885, -71.064593],
       items: [
         {
           leg: "car",
@@ -453,7 +453,7 @@ window.TRIP = {
     },
     {
       title: "Book museums and dinner ahead",
-      text: "The Breakers and the Isabella Stewart Gardner Museum both use timed-entry tickets that can sell out on weekends, and Coastal Queen Cruises requires advance reservations. Note that both the Gardner and MFA are closed on Tuesdays, and Temple Records is closed on Sundays."
+      text: "The Breakers and the Isabella Stewart Gardner Museum both use timed-entry tickets that can sell out on weekends, and Coastal Queen Cruises are worth booking ahead online. Note that both the Gardner and the MFA are closed on Tuesdays, and Temple Records is closed on Sundays."
     },
     {
       title: "Layers, cash, and seasonal hours",
